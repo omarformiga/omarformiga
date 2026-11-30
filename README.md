@@ -1,17 +1,3 @@
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/omar-formiga/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
-</div>
-
-###
-
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=omarformiga.omarformiga&"  />
-</div>
-
-###
-
 <h1 data-importer="text" align="center">Hey there 👋</h1>
 
 ###
@@ -21,6 +7,14 @@
 ###
 
 <p data-importer="text" align="left">I'm Omar Formiga from Recife/Brasil<br><br>- 📚 I'm currently learning Python and JavaScript<br>- ⚡ In my free time I usually play some videogames</p>
+
+<div data-importer="socials" align="left">
+  <a href="https://www.linkedin.com/in/omar-formiga/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
+  </a>
+  <img width="8" />
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=omarformiga.omarformiga&" height="25" alt="visitor badge" />
+</div>
 
 ###
 
