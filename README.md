@@ -6,7 +6,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm Omar Formiga from Recife/Brasil<br><br>- 📚 I'm currently learning Python and JavaScript<br>- ⚡ In my free time I usually play some videogames<br>- 😃 I speak Portuguese and English<br>- 💭 I am interested in learning SQL or AWS </p>
+<p data-importer="text" align="left">I'm Omar Formiga from Recife/Brazil<br><br>- 📚 I'm currently learning Python and JavaScript<br>- ⚡ In my free time I usually play some videogames<br>- 😃 I speak Portuguese and English<br>- 💭 I am interested in learning SQL or AWS </p>
 
 <div data-importer="socials" align="center">
   <a href="https://www.linkedin.com/in/omar-formiga/" target="_blank">
